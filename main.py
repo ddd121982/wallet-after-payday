@@ -3,7 +3,9 @@ import os
 # Your Wallet the Day After Payday: One Honest Line: one line in the
 # wallet's own voice, the day after payday, naming the exact purchases,
 # bill and promise that emptied it: a $68 "emergency" gaming headset,
-# the electric bill, and a solemn promise to start saving Monday.
+# the electric bill, and a solemn promise to start saving Monday. The
+# line turns on the calendar: payday Friday, emptied by Saturday, and
+# the saving promise is already overdue because Monday hasn't arrived.
 LINE = "Friday I was fat with payday. By Saturday he'd spent me on a $68 'emergency' headset, the electric bill, and a solemn promise to start saving Monday — and Monday hasn't even come yet."
 
 def main():
